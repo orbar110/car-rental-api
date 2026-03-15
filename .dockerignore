@@ -1,0 +1,10 @@
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+*.log
+pytest_cache
+venv
+.git
+.gitignore
+car_rental.db
